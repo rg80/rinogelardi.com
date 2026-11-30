@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rino Gelardi · IT Infrastructure Governance</title>
 <meta name="description" content="Rino Gelardi, IT Infrastructure Governance. Turin, Italy, remote. Website under construction.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
 <meta name="theme-color" content="#F4F4F2">
 <!--
   Temporary landing page: the email signature (FIRMA_info_EN.html layout) scaled up,
   plus one line saying the site is under construction. English only (owner, 2026-11-26).
   Identity: direction A "Svizzera, sobria" (BRAND_Immagine_Coordinata.md).
   Light blue #6E9BD1 only inside the monogram; Blu Torino #1D3A5F only on the role line.
-  No external requests: Inter only if installed, otherwise Helvetica/Arial (no Google Fonts:
-  it would send visitors' IPs to Google, GDPR issue).
+  No external requests: Inter is served from this site (fonts/InterVariable.woff2, OFL licence in fonts/),
+  Helvetica/Arial as fallback (no Google Fonts: it would send visitors' IPs to Google, GDPR issue).
   Everything is sized from --u, so the whole signature scales as one block.
 -->
 <script type="application/ld+json">
@@ -29,6 +29,7 @@
 }
 </script>
 <style>
+  @font-face { font-family: "Inter"; src: url(fonts/InterVariable.woff2) format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
   :root {
     --ink: #111418;
     --text: #2A2E33;
